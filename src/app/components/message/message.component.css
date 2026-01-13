@@ -1,0 +1,119 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+
+    &.grid {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        row-gap: 8px;
+        column-gap: 12px;
+        align-items: end !important;
+
+        &.right {
+            justify-items: end;
+        }
+
+        &.left {
+            justify-items: start;
+        }
+    }
+
+    &.right {
+        align-items: end;
+    }
+
+    &.left {
+        align-items: start;
+    }
+
+    .logo {
+        height: 45px;
+    }
+
+    .time {
+        font:
+            normal 400 10px Poppins,
+            sans-serif;
+        color: var(--time-color);
+    }
+
+    .text-container {
+        background: var(--grey-100-color) !important;
+        padding: 8px 12px;
+        border-radius: 23px;
+        box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1) !important;
+        max-width: min(720px, 92%);
+
+        &.highlighted {
+            background: var(--primary-color) !important;
+            box-shadow: 0 2px 7px rgba(0, 0, 0, 0.1) !important;
+
+            .text {
+                color: white !important;
+            }
+        }
+
+        &.right {
+            border-bottom-right-radius: 0;
+        }
+
+        &.left {
+            border-bottom-left-radius: 0;
+        }
+
+        .text {
+          font: normal 500 16px Poppins, sans-serif !important;
+    color: var(--grey-900-color) !important;
+    display: block;
+    text-align: start;
+    white-space: pre-wrap;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+
+            strong {
+                font-weight: 700 !important;
+            }
+
+            &.clickable {
+                cursor: pointer;
+                transition: color 0.2s;
+            }
+
+            &.clickable:hover {
+                color: #0056b3 !important;
+                text-decoration: underline;
+            }
+            ul,
+            ol {
+                margin: 8px 0 12px 0;
+                padding-left: 1.25rem;
+            }
+
+            li {
+                margin: 6px 0;
+            }
+        }
+
+        .retry-btn {
+            background-color: transparent;
+            color: #d32f2f;
+            border: 1px solid #d32f2f;
+            border-radius: 6px;
+            padding: 4px 12px;
+            margin-top: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+            font-family: Poppins, sans-serif;
+
+            &:hover {
+                background-color: #d32f2f;
+                color: white;
+            }
+        }
+    }
+}

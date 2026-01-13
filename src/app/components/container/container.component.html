@@ -1,0 +1,9 @@
+@if (!isOpen()) {
+    <app-chat-toggle />
+} @else {
+    <mat-card class="container">
+        <app-header />
+        <app-content />
+        <app-footer />
+    </mat-card>
+}

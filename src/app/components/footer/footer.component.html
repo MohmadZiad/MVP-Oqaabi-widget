@@ -1,0 +1,6 @@
+<div class="footer-content">
+    <input class="app-input message-input" [(ngModel)]="userInput" placeholder="Type your message..." (keyup.enter)="onEnter()" />
+    <button class="send-button" mat-mini-fab (click)="onClick()">
+        <img class="send-button-icon" src="/assets/images/send.svg" alt="send">
+    </button>
+</div>

@@ -1,0 +1,40 @@
+.chatbot-toggle-icon {
+    z-index: 1000;
+    cursor: pointer;
+    position: fixed;
+    bottom: 5px;
+    right: 10px;
+    width: 210px;
+    color: #333333;
+    font: normal 400 14px Poppins;
+}
+
+@keyframes MoveUpDown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate {
+    animation: MoveUpDown 3s linear infinite;
+}
+
+.logo {
+    float: right;
+    max-width: 100px;
+    max-height: 100px;
+}
+
+.help-text {
+    border-radius: 1.125rem 1.125rem 0;
+    background: white;
+    box-shadow: 1px 1px 10px 5px #d3d3d3;
+    color: #054239;
+    padding: 10px;
+    width: 135px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}

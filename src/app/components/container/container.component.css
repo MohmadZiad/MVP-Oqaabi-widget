@@ -1,0 +1,64 @@
+.container {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 600px;
+    z-index: 1000;
+    height: 97%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    background: transparent;
+}
+
+/* @media (max-width: 600px) {
+    .container {
+        width:calc(90% - 10px)!important
+    }
+}
+
+@media (max-width: 360px) {
+    .container {
+        width:calc(97% - 10px)!important
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        width:calc(65% - 10px)
+    }
+}
+
+@media (min-width: 1025px) {
+    .container {
+        width:calc(25% - 10px)
+    }
+}
+
+@media (min-width: 1026px) and (max-width: 1350px) {
+    .container {
+        width:calc(35% - 10px)!important
+    }
+} */
+
+
+/* .header-container {
+    border: 2px solid rgb(210, 182, 79);
+    border-radius: 20px;
+    overflow: hidden;
+} */
+
+/* .content-container {
+    border: 2px solid rgb(210, 182, 79);
+    border-radius: 20px;
+    flex: 1;
+    background: white;   
+    margin-top: 16px;
+}
+
+app-footer {
+    border: 2px solid rgb(210, 182, 79); 
+    border-radius: 20px;
+} */

@@ -1,0 +1,48 @@
+<div class="content">
+    <div #chatContainer class="scroll">
+        @if (chatMessages().length) {
+            @for (message of chatMessages(); track message.id) {
+                <app-message [message]="message" />
+            }
+        } @else {
+            <div class="greeting-and-start-questions-container">
+                <img class="logo" src="/assets/images/syria-government-logo-v2.png" alt="logo"/>
+                <div
+                    class="greeting">
+                <span class="greeting-title">
+                Hi, I’m Oqaabi! 👋
+            </span>
+                    <span class="greeting-text">
+                 Your smart assistant — here to help you with government policies realted questions.
+            </span>
+                    <span class="greeting-text">
+                 Go ahead, ask me anything!
+            </span>
+                </div>
+                <div
+                    class="start-questions-container">
+                    <div class="start-questions-title">
+                        <span>You can start with these suggestions, but feel free to ask me anything.</span>
+                        <br>
+                        <span class="bold">I’m not limited to just these!</span>
+                    </div>
+                    <div class="start-questions-buttons">
+                        @for (question of startQuestions; track question) {
+                            <button
+                                class="app-button"
+                                (click)="onQuestionClick(question)">
+                                <div class="app-button-content">
+                                    <div class="badges-icon-container">
+                                        <img src="/assets/images/badges.svg">
+                                    </div>
+                                    {{ question }}
+                                    <img src="/assets/images/vector.svg" alt="vector">
+                                </div>
+                            </button>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

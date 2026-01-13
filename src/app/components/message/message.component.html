@@ -1,0 +1,41 @@
+@if (message().sender === SenderType.User) {
+    <div class="layout right">
+      <div class="text-container highlighted right">
+        <span class="text" dir="auto">{{ message().text }}</span>
+      </div>
+      <span class="time">
+        {{ message().time.getHours().toString().padStart(2, '0') }}:{{
+          message().time.getMinutes().toString().padStart(2, '0')
+        }}
+      </span>
+    </div>
+  }
+  
+  @if (message().sender === SenderType.Bot) {
+    <div class="layout grid left">
+      <img class="logo" src="/assets/images/syria-government-logo-v2.png" alt="logo" />
+      <div class="text-container left">
+        @if (message().status === MessageStatusType.Received) {
+          <span class="text" dir="auto" [innerHTML]="getFormattedText(message().text)"></span>
+        } @else if (message().status === MessageStatusType.Pending) {
+          <app-typing-indicator></app-typing-indicator>
+        } @else if (message().status === MessageStatusType.Error) {
+          <span class="text">Unable to fetch data</span>
+          <button type="button" (click)="onRetry()" class="retry-btn">Retry</button>
+        } @else {
+          <span class="text">Unable to fetch data</span>
+        }
+      </div>
+  
+      <div></div>
+  
+      @if (message().status === MessageStatusType.Received) {
+        <span class="time">
+          {{ message().time.getHours().toString().padStart(2, '0') }}:{{
+            message().time.getMinutes().toString().padStart(2, '0')
+          }}
+        </span>
+      }
+    </div>
+  }
+  

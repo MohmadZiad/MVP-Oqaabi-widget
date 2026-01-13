@@ -1,0 +1,51 @@
+:host {
+    height: 80px;
+    min-height: 80px;
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    border-radius: 20px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-content {
+    width: 100%;
+    height: 100%;
+    color: white;
+    background: var(--primary-color);
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px 0 28px;
+    border-radius: 17px; /* Parent radius (20px) - padding (3px) */
+}
+
+.logo {
+    height: 60px;
+}
+
+.title {
+    flex: 1;
+    font: normal 400 14px Poppins;
+}
+
+.close-button {
+    background-color: var(--accent-color);
+    border-radius: 150px;
+    border: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.close-button-icon {
+    width: 25px;
+    height: 25px;
+}
